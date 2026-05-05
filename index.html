@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kome | DevOps Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="hero">
+        <nav class="nav">
+            <span class="logo">Kome.dev</span>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#stack">Stack</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="hero-content">
+            <h1>Hello, I build &amp; ship things.</h1>
+            <p>This site runs in Docker, on EC2, behind Nginx, deployed by Jenkins.</p>
+            <a href="#stack" class="btn">See the stack</a>
+        </div>
+    </header>
+
+    <section id="about" class="section">
+        <h2>About</h2>
+        <p>I'm a DevOps engineer focused on cloud infrastructure, CI/CD, and reliable deployments.</p>
+    </section>
+
+    <section id="stack" class="section alt">
+        <h2>The Stack Behind This Page</h2>
+        <ul class="stack-list">
+            <li><strong>Docker</strong> — containerized Nginx serving these static files</li>
+            <li><strong>Jenkins</strong> — CI/CD pipeline pulls from GitHub and rebuilds the image</li>
+            <li><strong>Nginx (host)</strong> — reverse proxy &amp; TLS termination</li>
+            <li><strong>EC2</strong> — Ubuntu host on AWS</li>
+            <li><strong>DuckDNS</strong> — free subdomain pointing at the EC2 public IP</li>
+        </ul>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <p>Reach out: <a href="mailto:immaculateepole@gmail.com">immaculateepole@gmail.com</a></p>
+    </section>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Kome. Deployed via Jenkins.</p>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
